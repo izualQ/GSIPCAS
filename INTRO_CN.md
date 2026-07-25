@@ -49,7 +49,9 @@
 
 ## 代码仓库
 
-GitHub：上传后将在 README 中给出链接（仓库名 `GSIPCAS`）。
+GitHub：https://github.com/izualQ/GSIPCAS
+
+中文介绍帖（可直接转发）：本仓库 `INTRO_CN.md`。
 
 本地运行概要：
 
